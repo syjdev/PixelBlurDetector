@@ -1,4 +1,4 @@
-# PixelBlurDetector
+# PixelBlurDetector: On-Device Blur Detector
 
 **Find the blurry regions of a photo, pixel by pixel, on iOS and Android.**
 
