@@ -8,6 +8,8 @@ the map to the fraction of blurry pixels. Everything runs on the device with a s
 segmentation model, through Core ML on iOS and TensorFlow Lite on Android, and both platforms
 produce matching results.
 
+**[Try the pixel blur detector in browser (Hugging Face Demo)](https://huggingface.co/spaces/syjdev/pixel-blur-detector)**
+
 <p>
   <img src="https://img.shields.io/badge/iOS-16.2+-0099FF?style=flat&logo=apple" />
   <img src="https://img.shields.io/badge/Android-API%2026+-3DDC84?style=flat&logo=android&logoColor=white" />
